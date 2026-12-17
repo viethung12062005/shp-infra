@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars (git-ignored). Placeholders only; never commit real OCIDs, keys or addresses.
+region           = "REGION"
+tenancy_ocid     = "ocid1.tenancy.PLACEHOLDER"
+compartment_ocid = "ocid1.compartment.PLACEHOLDER"
+
+email_domain = "mail.example.com"
+# At least 14 days after the apply. The rule cannot be removed or shortened after this time.
+audit_retention_lock_time = "YYYY-MM-DDT00:00:00Z"
+admin_cidrs               = ["203.0.113.10/32"]
+
+# New VM mode (default)
+availability_domain = "AD-NAME"
+image_id            = "ocid1.image.PLACEHOLDER"
+ssh_public_key      = "ssh-ed25519 PUBLIC-KEY-ONLY"
+
+# Reuse mode: no instance, VNIC, subnet or security list is created or changed
+# existing_instance_id = "ocid1.instance.PLACEHOLDER"
