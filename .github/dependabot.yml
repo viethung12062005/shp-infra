@@ -2,10 +2,10 @@
 version: 2
 updates:
   - package-ecosystem: terraform
-    directories: ["/bootstrap", "/envs/uat", "/envs/prod", "/modules/*"]
+    directories: ["/oci/bootstrap", "/oci/env"]
     schedule: { interval: weekly }
     groups:
-      # One PR for all provider bumps so the stacks and modules move together.
+      # One PR for all provider bumps so both roots move together.
       providers: { patterns: ["*"] }
   - package-ecosystem: github-actions
     directory: "/"

@@ -1,0 +1,17 @@
+# Copy to backend.tf (git-ignored) to keep the state in the oci/bootstrap bucket through the S3-compatible API.
+# Needs Terraform 1.6 or newer. Credentials are a customer secret key, given as AWS_ACCESS_KEY_ID and
+# AWS_SECRET_ACCESS_KEY; never write them here.
+terraform {
+  backend "s3" {
+    bucket                      = "shp-tfstate"
+    key                         = "env.tfstate"
+    region                      = "REGION"
+    endpoints                   = { s3 = "https://NAMESPACE.compat.objectstorage.REGION.oraclecloud.com" }
+    use_path_style              = true
+    skip_region_validation      = true
+    skip_credentials_validation = true
+    skip_requesting_account_id  = true
+    skip_metadata_api_check     = true
+    skip_s3_checksum            = true
+  }
+}

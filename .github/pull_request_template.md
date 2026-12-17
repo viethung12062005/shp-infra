@@ -3,10 +3,10 @@
 - Related story / ADR: <!-- e.g. US-070, ADR-0009 -->
 
 ## Changes
-<!-- What and why; what the reviewer should look at; which environment it affects (uat/prod) -->
+<!-- What and why; what the reviewer should look at; which part it affects (oci/bootstrap, oci/env, scripts) -->
 
 ## Definition of Done
-- [ ] CI green (validate/plan/lint) and the plan/render output has been read
+- [ ] CI green (fmt, validate, test, lint, scan)
 - [ ] No secret, key or password in code, values or logs
 - [ ] The image/chart/module change is pinned to a version or digest, never `latest`
 - [ ] Related docs/runbooks are updated
