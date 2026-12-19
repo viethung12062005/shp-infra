@@ -10,7 +10,7 @@ locals {
   script_dir = "${path.module}/../../scripts/bootstrap"
   cloud_init = join("\n", ["#cloud-config", yamlencode({
     package_update = true
-    packages       = ["curl", "ca-certificates", "unattended-upgrades"]
+    packages       = ["curl", "ca-certificates", "git", "unattended-upgrades"]
     # install-k3d.sh needs lib.sh and the cluster config next to it.
     write_files = [for f in ["install-k3d.sh", "lib.sh", "k3d-shp.yaml", "shp-up.sh", "shp-down.sh", "uninstall-k3d.sh"] : {
       path        = "/opt/shp/${f}"
