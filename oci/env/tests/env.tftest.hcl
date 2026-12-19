@@ -42,8 +42,8 @@ run "create_vm" {
   }
 
   assert {
-    condition     = toset(keys(output.buckets)) == toset(["documents", "quarantine", "kb", "backups", "audit"])
-    error_message = "The five buckets must exist."
+    condition     = toset(keys(output.buckets)) == toset(["documents", "quarantine", "kb", "ocr", "backups", "audit"]) && output.buckets["ocr"] == "shp-ocr"
+    error_message = "The six buckets (including shp-ocr) must exist."
   }
 
   assert {

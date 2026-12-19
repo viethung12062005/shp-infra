@@ -41,5 +41,5 @@ bash scripts/tests/test-bootstrap.sh
 `terraform test` uses a mocked provider, so it needs no OCI account (only the provider download on the first `init`).
 
 ## Not done yet
-Nothing has been applied to OCI. Argo CD installation is manual (`install-k3d.sh` skips it), the optional data volume is
-not formatted or mounted, and SMTP credentials and the backup key are created by hand.
+Nothing has been applied to OCI. The optional data volume is not formatted or mounted, and SMTP credentials and the
+backup key are created by hand.

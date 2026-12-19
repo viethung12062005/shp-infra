@@ -3,7 +3,7 @@ data "oci_objectstorage_namespace" "this" {
 }
 
 resource "oci_objectstorage_bucket" "data" {
-  for_each       = toset(["documents", "quarantine", "kb", "backups"])
+  for_each       = toset(["documents", "quarantine", "kb", "ocr", "backups"])
   compartment_id = var.compartment_ocid
   namespace      = data.oci_objectstorage_namespace.this.namespace
   name           = "${var.bucket_prefix}-${each.key}"

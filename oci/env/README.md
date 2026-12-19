@@ -1,6 +1,6 @@
 # oci/env
 
-The SHP runtime: one Always Free Ampere A1 VM (4 OCPU, 24 GB) that runs k3d, its network security group, five private
+The SHP runtime: one Always Free Ampere A1 VM (4 OCPU, 24 GB) that runs k3d, its network security group, six private
 buckets, Vault and master key, the instance-principal policy and Email Delivery.
 
 Apply `oci/bootstrap` first. A tenancy administrator applies this root (it creates a dynamic group).
